@@ -1,0 +1,5 @@
+# Create a ship with two torpedo stores each with 1 bullet that never fail
+GT4500,1,0,1,0
+TORPEDO,SINGLE
+TORPEDO,SINGLE
+TORPEDO,SINGLE
